@@ -1,0 +1,6 @@
+pandas #To read the csv dataset
+numpy #To perform any numeric calculations
+Flask #To crate various  routes of webpages
+scikit-learn #To train machine learning model
+joblib #To store the trained model in a pickle file
+gunicorn #To run flask
